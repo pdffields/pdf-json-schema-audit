@@ -1,0 +1,23 @@
+{
+  "name": "pdf-json-schema-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect PDF documents for JSON extraction readiness (version, page count, tagged StructTreeRoot, AcroForm fields, encryption, and shadow %%EOF revisions).",
+  "type": "module",
+  "bin": {
+    "pdf-json-schema-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "json",
+    "extraction",
+    "schema",
+    "audit",
+    "pdffields",
+    "cli"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pdf-to-json"
+}
